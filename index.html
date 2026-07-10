@@ -4,43 +4,63 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Caleb Pastrana | Portfolio</title>
+<meta name="description" content="Caleb Pastrana — WordPress Developer building fast, custom websites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header class="navbar">
+<header class="navbar" id="navbar">
   <div class="container nav-inner">
-    <a href="#home" class="logo">Caleb Pastrana</a>
-    <nav>
+    <a href="#home" class="logo"><span class="logo-mark">&lt;/&gt;</span> Caleb Pastrana</a>
+    <nav id="siteNav" aria-label="Primary">
       <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#about"><span class="nav-num">01.</span> About</a></li>
+        <li><a href="#projects"><span class="nav-num">02.</span> Projects</a></li>
+        <li><a href="#skills"><span class="nav-num">03.</span> Skills</a></li>
+        <li><a href="#contact"><span class="nav-num">04.</span> Contact</a></li>
       </ul>
     </nav>
-    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+        <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+      </button>
+      <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false" aria-controls="siteNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </div>
 </header>
 
 <section id="home" class="hero">
+  <div class="hero-glow" aria-hidden="true"></div>
   <div class="container hero-inner">
+    <p class="hero-badge"><span class="pulse-dot" aria-hidden="true"></span> Available for new opportunities</p>
     <p class="hero-eyebrow">Hi, my name is</p>
     <h1>Caleb Pastrana.</h1>
-    <h2>WordPress Developer building fast, custom websites.</h2>
+    <h2>I build <span class="gradient-text">fast, custom websites</span> with WordPress.</h2>
     <p class="hero-text">
       I turn ideas into clean, scalable code — from full WordPress theme builds to
       custom PHP systems — always with a focus on performance and a smooth user experience.
     </p>
-    <a href="#projects" class="btn">View My Work</a>
+    <div class="hero-cta">
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+      <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+    </div>
   </div>
+  <a href="#about" class="scroll-hint" aria-label="Scroll to About section">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+  </a>
 </section>
 
 <section id="about" class="section">
   <div class="container">
-    <h2 class="section-title"><span>01.</span> About Me</h2>
+    <h2 class="section-title reveal"><span>01.</span> About Me</h2>
     <div class="about-grid">
-      <div class="about-text">
+      <div class="about-text reveal">
         <p>
           WordPress Developer with nearly three years of hands-on experience building
           custom, high-performance websites. I enjoy turning ideas into clean, scalable
@@ -48,17 +68,22 @@
           builds to custom PHP systems, always with a focus on performance and a smooth
           user experience.
         </p>
+        <p>
+          I work as part of a full agency team — designers, project managers, and
+          account managers — where I own the development side end to end. Every
+          project below was delivered that way: a team effort, with the code in my hands.
+        </p>
       </div>
       <div class="about-stats">
-        <div class="stat-card">
-          <span class="stat-number">3</span>
+        <div class="stat-card reveal">
+          <span class="stat-number">3<span class="stat-plus">+</span></span>
           <span class="stat-label">Years Experience</span>
         </div>
-        <div class="stat-card">
+        <div class="stat-card reveal">
           <span class="stat-number">7</span>
           <span class="stat-label">Projects Delivered</span>
         </div>
-        <div class="stat-card">
+        <div class="stat-card reveal">
           <span class="stat-number stat-number-sm">WordPress</span>
           <span class="stat-label">Core Focus</span>
         </div>
@@ -69,70 +94,112 @@
 
 <section id="projects" class="section alt">
   <div class="container">
-    <h2 class="section-title"><span>02.</span> Projects</h2>
+    <h2 class="section-title reveal"><span>02.</span> Projects</h2>
     <div class="projects-grid">
 
-      <article class="project-card">
-        <h3>GRM Biowood</h3>
+      <article class="project-card reveal">
+        <div class="card-top">
+          <span class="folder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <a class="external-link" href="https://grmbiowood.com.ph/" target="_blank" rel="noopener" aria-label="Visit GRM Biowood live site">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <h3><a href="https://grmbiowood.com.ph/" target="_blank" rel="noopener">GRM Biowood</a></h3>
         <p>Corporate site for a Philippine supplier of wood-plastic composite products — decking, wall panels, ceilings, and louvers marketed as durable, termite-resistant alternatives to real wood.</p>
+        <p class="project-role"><span>My role:</span> Development</p>
         <div class="tags"><span>WordPress</span><span>PHP</span><span>Bootstrap</span></div>
-        <div class="project-links">
-          <a href="https://grmbiowood.com.ph/" target="_blank" rel="noopener">Live Site</a>
-        </div>
       </article>
 
-      <article class="project-card">
-        <h3>Richfields Plastics</h3>
+      <article class="project-card reveal">
+        <div class="card-top">
+          <span class="folder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <a class="external-link" href="https://richfieldsplastics.com/" target="_blank" rel="noopener" aria-label="Visit Richfields Plastics live site">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <h3><a href="https://richfieldsplastics.com/" target="_blank" rel="noopener">Richfields Plastics</a></h3>
         <p>Company site for a plastic injection molding manufacturer, showcasing precision molding, mold design, overmolding, and assembly services for automotive and consumer goods clients.</p>
+        <p class="project-role"><span>My role:</span> Development</p>
         <div class="tags"><span>WordPress</span><span>PHP</span><span>Bootstrap</span></div>
-        <div class="project-links">
-          <a href="https://richfieldsplastics.com/" target="_blank" rel="noopener">Live Site</a>
-        </div>
       </article>
 
-      <article class="project-card">
-        <h3>Reinette &amp; Co.</h3>
+      <article class="project-card reveal">
+        <div class="card-top">
+          <span class="folder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <a class="external-link" href="https://reinetteandco.ph/" target="_blank" rel="noopener" aria-label="Visit Reinette and Co live site">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <h3><a href="https://reinetteandco.ph/" target="_blank" rel="noopener">Reinette &amp; Co.</a></h3>
         <p>E-commerce-style site for a home fragrance brand selling handcrafted candles, diffusers, wax melts, and room sprays.</p>
+        <p class="project-role"><span>My role:</span> Development</p>
         <div class="tags"><span>WordPress</span><span>PHP</span><span>JavaScript</span></div>
-        <div class="project-links">
-          <a href="https://reinetteandco.ph/" target="_blank" rel="noopener">Live Site</a>
-        </div>
       </article>
 
-      <article class="project-card">
-        <h3>Bank of Makati</h3>
+      <article class="project-card reveal">
+        <div class="card-top">
+          <span class="folder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <a class="external-link" href="https://bankofmakati.com.ph/" target="_blank" rel="noopener" aria-label="Visit Bank of Makati live site">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <h3><a href="https://bankofmakati.com.ph/" target="_blank" rel="noopener">Bank of Makati</a></h3>
         <p>Banking institution site presenting savings accounts, loans, debit cards, and business financing products for individuals and SMEs.</p>
+        <p class="project-role"><span>My role:</span> Development</p>
         <div class="tags"><span>WordPress</span><span>PHP</span><span>Bootstrap</span></div>
-        <div class="project-links">
-          <a href="https://bankofmakati.com.ph/" target="_blank" rel="noopener">Live Site</a>
-        </div>
       </article>
 
-      <article class="project-card">
-        <h3>CWS Philippines</h3>
+      <article class="project-card reveal">
+        <div class="card-top">
+          <span class="folder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <a class="external-link" href="https://cwsphilippines.com/" target="_blank" rel="noopener" aria-label="Visit CWS Philippines live site">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <h3><a href="https://cwsphilippines.com/" target="_blank" rel="noopener">CWS Philippines</a></h3>
         <p>Site for a water treatment company offering NSF-certified filtration, reverse osmosis, UV disinfection, and water softener systems for homes and businesses.</p>
+        <p class="project-role"><span>My role:</span> Development</p>
         <div class="tags"><span>WordPress</span><span>PHP</span><span>Bootstrap</span></div>
-        <div class="project-links">
-          <a href="https://cwsphilippines.com/" target="_blank" rel="noopener">Live Site</a>
-        </div>
       </article>
 
-      <article class="project-card">
-        <h3>TripHappy</h3>
+      <article class="project-card reveal">
+        <div class="card-top">
+          <span class="folder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <a class="external-link" href="https://triphappy.ph/" target="_blank" rel="noopener" aria-label="Visit TripHappy live site">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
+        </div>
+        <h3><a href="https://triphappy.ph/" target="_blank" rel="noopener">TripHappy</a></h3>
         <p>Travel agency booking platform for Philippine tours, island hopping, hotel bookings, car rentals, and travel insurance.</p>
+        <p class="project-role"><span>My role:</span> Development</p>
         <div class="tags"><span>WordPress</span><span>PHP</span><span>JavaScript</span></div>
-        <div class="project-links">
-          <a href="https://triphappy.ph/" target="_blank" rel="noopener">Live Site</a>
-        </div>
       </article>
 
-      <article class="project-card">
-        <h3>Megaworld BGC</h3>
-        <p>Real estate site for premium residential condominium developments in Bonifacio Global City, covering pre-selling and ready-for-occupancy units.</p>
-        <div class="tags"><span>WordPress</span><span>PHP</span><span>Bootstrap</span></div>
-        <div class="project-links">
-          <a href="https://megaworld-bgc.com/" target="_blank" rel="noopener">Live Site</a>
+      <article class="project-card reveal">
+        <div class="card-top">
+          <span class="folder-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+          </span>
+          <a class="external-link" href="https://megaworld-bgc.com/" target="_blank" rel="noopener" aria-label="Visit Megaworld BGC live site">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+          </a>
         </div>
+        <h3><a href="https://megaworld-bgc.com/" target="_blank" rel="noopener">Megaworld BGC</a></h3>
+        <p>Real estate site for premium residential condominium developments in Bonifacio Global City, covering pre-selling and ready-for-occupancy units.</p>
+        <p class="project-role"><span>My role:</span> Development</p>
+        <div class="tags"><span>WordPress</span><span>PHP</span><span>Bootstrap</span></div>
       </article>
 
     </div>
@@ -141,28 +208,33 @@
 
 <section id="skills" class="section">
   <div class="container">
-    <h2 class="section-title"><span>03.</span> Skills</h2>
+    <h2 class="section-title reveal"><span>03.</span> Skills</h2>
     <div class="skills-grid">
-      <div class="skill-tag">HTML</div>
-      <div class="skill-tag">CSS</div>
-      <div class="skill-tag">PHP</div>
-      <div class="skill-tag">JavaScript</div>
-      <div class="skill-tag">WordPress</div>
-      <div class="skill-tag">Bootstrap</div>
+      <div class="skill-tag reveal"><span class="skill-dot" aria-hidden="true"></span>HTML</div>
+      <div class="skill-tag reveal"><span class="skill-dot" aria-hidden="true"></span>CSS</div>
+      <div class="skill-tag reveal"><span class="skill-dot" aria-hidden="true"></span>PHP</div>
+      <div class="skill-tag reveal"><span class="skill-dot" aria-hidden="true"></span>JavaScript</div>
+      <div class="skill-tag reveal"><span class="skill-dot" aria-hidden="true"></span>WordPress</div>
+      <div class="skill-tag reveal"><span class="skill-dot" aria-hidden="true"></span>Bootstrap</div>
     </div>
   </div>
 </section>
 
 <section id="contact" class="section alt contact">
   <div class="container">
-    <h2 class="section-title"><span>04.</span> Get In Touch</h2>
-    <p>
-      I'm currently open to new opportunities. Whether you have a question or just
-      want to say hi, feel free to reach out!
-    </p>
-    <a href="mailto:pastranacaleb22@gmail.com" class="btn">Say Hello</a>
-    <div class="socials">
-      <a href="https://www.linkedin.com/in/caleb-pastrana-5b5472281" target="_blank" rel="noopener" aria-label="LinkedIn">LinkedIn</a>
+    <h2 class="section-title reveal"><span>04.</span> Get In Touch</h2>
+    <div class="reveal">
+      <p>
+        I'm currently open to new opportunities. Whether you have a question or just
+        want to say hi, feel free to reach out!
+      </p>
+      <a href="mailto:pastranacaleb22@gmail.com" class="btn btn-primary">Say Hello</a>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/caleb-pastrana-5b5472281" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+          LinkedIn
+        </a>
+      </div>
     </div>
   </div>
 </section>
